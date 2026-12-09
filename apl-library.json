@@ -1,20 +1,20 @@
 {
-  "name": "webmirror",
-  "package": "webmirror",
-  "version": "1.0.0",
-  "title": "مكتبة webmirror — مكتبة webmirror للغة APL للغة APL",
-  "description": "مكتبة webmirror للغة APL. كلمات عربية للغة APL تلف حزمة webmirror.",
-  "entry": "webmirror_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "webmirror"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "webmirror"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-webmirror"
+ "name": "webmirror",
+ "package": "webmirror",
+ "version": "1.0.0",
+ "title": "مكتبة webmirror للغة APL",
+ "description": "مكتبة webmirror للغة APL. كلمات عربية للغة APL تلف حزمة webmirror.",
+ "entry": "webmirror_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "webmirror"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "webmirror"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-webmirror"
 }
