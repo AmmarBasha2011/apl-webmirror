@@ -3,7 +3,7 @@
  "package": "webmirror",
  "version": "1.0.0",
  "title": "مكتبة webmirror للغة APL",
- "description": "مكتبة webmirror للغة APL. كلمات عربية للغة APL تلف حزمة webmirror.",
+ "description": "نسخ المواقع وتحميلها محليًا بأسماء عربية: الروابط والتنزيل.",
  "entry": "webmirror_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
